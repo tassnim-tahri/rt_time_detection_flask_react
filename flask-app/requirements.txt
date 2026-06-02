@@ -1,0 +1,11 @@
+# Minimal deps: Flask API + YOLO + live MJPEG (no LangChain unless you install requirements-llm.txt)
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+flask>=3.0.0
+flask-cors>=4.0.0
+lap>=0.5.12
+yolox
+langchain>=0.0.300
+langchain-ollama>=0.0.50
+langchain-groq>=0.0.20
+langchain-community>=0.0.50

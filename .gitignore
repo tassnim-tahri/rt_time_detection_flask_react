@@ -1,0 +1,21 @@
+# React
+node_modules/
+build/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Models
+*.pt
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
+
+# Logs
+*.log

@@ -1,0 +1,743 @@
+{
+  "video_path": "F:\\PFE\\frt\\frd8\\flask-app\\drone.mp4",
+  "output_video_path": "F:\\PFE\\frt\\frd8\\flask-app\\outputs\\drone_annotated.mp4",
+  "total_frames": 637,
+  "fps": 60.0,
+  "duration_sec": 10.62,
+  "confidence_threshold": 0.25,
+  "total_detections": 419,
+  "frames_with_detections": 419,
+  "detection_frame_ratio": 0.6578,
+  "max_detections_in_frame": 1,
+  "avg_detections_per_frame": 0.6578,
+  "class_counts": {
+    "drone": 347,
+    "airplane": 72
+  },
+  "timeline_detections_per_second": {
+    "0": 15,
+    "1": 41,
+    "2": 52,
+    "3": 53,
+    "4": 32,
+    "5": 59,
+    "6": 60,
+    "7": 59,
+    "8": 48
+  },
+  "timeline_detections_per_second_per_class": {
+    "drone": {
+      "0": 15,
+      "1": 41,
+      "2": 52,
+      "3": 53,
+      "4": 32,
+      "5": 26,
+      "6": 28,
+      "7": 52,
+      "8": 48
+    },
+    "airplane": {
+      "5": 33,
+      "6": 32,
+      "7": 7
+    }
+  },
+  "top_confidence_events": [
+    {
+      "frame": 318,
+      "time_sec": 5.3,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8945,
+      "bbox_xyxy": [
+        351,
+        510,
+        699,
+        637
+      ]
+    },
+    {
+      "frame": 392,
+      "time_sec": 6.53,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.889,
+      "bbox_xyxy": [
+        326,
+        288,
+        636,
+        471
+      ]
+    },
+    {
+      "frame": 390,
+      "time_sec": 6.5,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8817,
+      "bbox_xyxy": [
+        329,
+        288,
+        637,
+        470
+      ]
+    },
+    {
+      "frame": 383,
+      "time_sec": 6.38,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8806,
+      "bbox_xyxy": [
+        341,
+        285,
+        644,
+        463
+      ]
+    },
+    {
+      "frame": 407,
+      "time_sec": 6.78,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8798,
+      "bbox_xyxy": [
+        309,
+        295,
+        604,
+        481
+      ]
+    },
+    {
+      "frame": 317,
+      "time_sec": 5.28,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8786,
+      "bbox_xyxy": [
+        353,
+        517,
+        698,
+        642
+      ]
+    },
+    {
+      "frame": 347,
+      "time_sec": 5.78,
+      "label": "airplane",
+      "track_id": 2,
+      "confidence": 0.8727,
+      "bbox_xyxy": [
+        321,
+        261,
+        690,
+        457
+      ]
+    },
+    {
+      "frame": 370,
+      "time_sec": 6.17,
+      "label": "airplane",
+      "track_id": 2,
+      "confidence": 0.8726,
+      "bbox_xyxy": [
+        344,
+        265,
+        654,
+        455
+      ]
+    },
+    {
+      "frame": 369,
+      "time_sec": 6.15,
+      "label": "airplane",
+      "track_id": 2,
+      "confidence": 0.872,
+      "bbox_xyxy": [
+        343,
+        263,
+        656,
+        454
+      ]
+    },
+    {
+      "frame": 293,
+      "time_sec": 4.88,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.871,
+      "bbox_xyxy": [
+        331,
+        610,
+        716,
+        754
+      ]
+    },
+    {
+      "frame": 368,
+      "time_sec": 6.13,
+      "label": "airplane",
+      "track_id": 2,
+      "confidence": 0.8697,
+      "bbox_xyxy": [
+        342,
+        261,
+        657,
+        454
+      ]
+    },
+    {
+      "frame": 371,
+      "time_sec": 6.18,
+      "label": "airplane",
+      "track_id": 2,
+      "confidence": 0.8694,
+      "bbox_xyxy": [
+        343,
+        265,
+        654,
+        455
+      ]
+    },
+    {
+      "frame": 375,
+      "time_sec": 6.25,
+      "label": "airplane",
+      "track_id": 2,
+      "confidence": 0.8679,
+      "bbox_xyxy": [
+        347,
+        275,
+        645,
+        456
+      ]
+    },
+    {
+      "frame": 312,
+      "time_sec": 5.2,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8675,
+      "bbox_xyxy": [
+        350,
+        553,
+        699,
+        679
+      ]
+    },
+    {
+      "frame": 388,
+      "time_sec": 6.47,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8674,
+      "bbox_xyxy": [
+        328,
+        286,
+        641,
+        470
+      ]
+    },
+    {
+      "frame": 290,
+      "time_sec": 4.83,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8671,
+      "bbox_xyxy": [
+        327,
+        611,
+        712,
+        754
+      ]
+    },
+    {
+      "frame": 346,
+      "time_sec": 5.77,
+      "label": "airplane",
+      "track_id": 2,
+      "confidence": 0.8667,
+      "bbox_xyxy": [
+        321,
+        267,
+        689,
+        459
+      ]
+    },
+    {
+      "frame": 298,
+      "time_sec": 4.97,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8661,
+      "bbox_xyxy": [
+        330,
+        605,
+        710,
+        748
+      ]
+    },
+    {
+      "frame": 296,
+      "time_sec": 4.93,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.866,
+      "bbox_xyxy": [
+        317,
+        607,
+        714,
+        757
+      ]
+    },
+    {
+      "frame": 389,
+      "time_sec": 6.48,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8652,
+      "bbox_xyxy": [
+        328,
+        286,
+        640,
+        470
+      ]
+    },
+    {
+      "frame": 295,
+      "time_sec": 4.92,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8649,
+      "bbox_xyxy": [
+        329,
+        609,
+        720,
+        757
+      ]
+    },
+    {
+      "frame": 351,
+      "time_sec": 5.85,
+      "label": "airplane",
+      "track_id": 2,
+      "confidence": 0.8647,
+      "bbox_xyxy": [
+        323,
+        250,
+        685,
+        452
+      ]
+    },
+    {
+      "frame": 299,
+      "time_sec": 4.98,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8646,
+      "bbox_xyxy": [
+        343,
+        605,
+        714,
+        744
+      ]
+    },
+    {
+      "frame": 292,
+      "time_sec": 4.87,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8642,
+      "bbox_xyxy": [
+        331,
+        610,
+        714,
+        753
+      ]
+    },
+    {
+      "frame": 348,
+      "time_sec": 5.8,
+      "label": "airplane",
+      "track_id": 2,
+      "confidence": 0.8634,
+      "bbox_xyxy": [
+        320,
+        256,
+        690,
+        455
+      ]
+    },
+    {
+      "frame": 291,
+      "time_sec": 4.85,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8632,
+      "bbox_xyxy": [
+        331,
+        611,
+        712,
+        753
+      ]
+    },
+    {
+      "frame": 349,
+      "time_sec": 5.82,
+      "label": "airplane",
+      "track_id": 2,
+      "confidence": 0.8632,
+      "bbox_xyxy": [
+        318,
+        252,
+        690,
+        455
+      ]
+    },
+    {
+      "frame": 419,
+      "time_sec": 6.98,
+      "label": "airplane",
+      "track_id": 2,
+      "confidence": 0.8632,
+      "bbox_xyxy": [
+        307,
+        340,
+        555,
+        496
+      ]
+    },
+    {
+      "frame": 289,
+      "time_sec": 4.82,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8624,
+      "bbox_xyxy": [
+        319,
+        611,
+        709,
+        756
+      ]
+    },
+    {
+      "frame": 367,
+      "time_sec": 6.12,
+      "label": "airplane",
+      "track_id": 2,
+      "confidence": 0.8623,
+      "bbox_xyxy": [
+        340,
+        258,
+        659,
+        454
+      ]
+    },
+    {
+      "frame": 406,
+      "time_sec": 6.77,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8623,
+      "bbox_xyxy": [
+        309,
+        292,
+        608,
+        480
+      ]
+    },
+    {
+      "frame": 311,
+      "time_sec": 5.18,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8612,
+      "bbox_xyxy": [
+        347,
+        558,
+        699,
+        685
+      ]
+    },
+    {
+      "frame": 387,
+      "time_sec": 6.45,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8611,
+      "bbox_xyxy": [
+        329,
+        283,
+        644,
+        469
+      ]
+    },
+    {
+      "frame": 448,
+      "time_sec": 7.47,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.861,
+      "bbox_xyxy": [
+        306,
+        455,
+        466,
+        547
+      ]
+    },
+    {
+      "frame": 449,
+      "time_sec": 7.48,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8604,
+      "bbox_xyxy": [
+        306,
+        458,
+        466,
+        548
+      ]
+    },
+    {
+      "frame": 350,
+      "time_sec": 5.83,
+      "label": "airplane",
+      "track_id": 2,
+      "confidence": 0.859,
+      "bbox_xyxy": [
+        321,
+        251,
+        687,
+        453
+      ]
+    },
+    {
+      "frame": 297,
+      "time_sec": 4.95,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8588,
+      "bbox_xyxy": [
+        320,
+        606,
+        712,
+        754
+      ]
+    },
+    {
+      "frame": 314,
+      "time_sec": 5.23,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8579,
+      "bbox_xyxy": [
+        358,
+        540,
+        690,
+        660
+      ]
+    },
+    {
+      "frame": 320,
+      "time_sec": 5.33,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8579,
+      "bbox_xyxy": [
+        353,
+        495,
+        694,
+        620
+      ]
+    },
+    {
+      "frame": 313,
+      "time_sec": 5.22,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8563,
+      "bbox_xyxy": [
+        355,
+        548,
+        694,
+        670
+      ]
+    },
+    {
+      "frame": 319,
+      "time_sec": 5.32,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.854,
+      "bbox_xyxy": [
+        348,
+        501,
+        699,
+        630
+      ]
+    },
+    {
+      "frame": 450,
+      "time_sec": 7.5,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.853,
+      "bbox_xyxy": [
+        304,
+        459,
+        464,
+        550
+      ]
+    },
+    {
+      "frame": 385,
+      "time_sec": 6.42,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8524,
+      "bbox_xyxy": [
+        334,
+        285,
+        644,
+        467
+      ]
+    },
+    {
+      "frame": 472,
+      "time_sec": 7.87,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8522,
+      "bbox_xyxy": [
+        314,
+        522,
+        435,
+        585
+      ]
+    },
+    {
+      "frame": 446,
+      "time_sec": 7.43,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8518,
+      "bbox_xyxy": [
+        304,
+        449,
+        469,
+        544
+      ]
+    },
+    {
+      "frame": 447,
+      "time_sec": 7.45,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8513,
+      "bbox_xyxy": [
+        304,
+        452,
+        468,
+        546
+      ]
+    },
+    {
+      "frame": 470,
+      "time_sec": 7.83,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8506,
+      "bbox_xyxy": [
+        314,
+        519,
+        434,
+        582
+      ]
+    },
+    {
+      "frame": 294,
+      "time_sec": 4.9,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8504,
+      "bbox_xyxy": [
+        327,
+        608,
+        719,
+        756
+      ]
+    },
+    {
+      "frame": 441,
+      "time_sec": 7.35,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.8498,
+      "bbox_xyxy": [
+        305,
+        430,
+        483,
+        537
+      ]
+    },
+    {
+      "frame": 468,
+      "time_sec": 7.8,
+      "label": "drone",
+      "track_id": 2,
+      "confidence": 0.849,
+      "bbox_xyxy": [
+        311,
+        512,
+        439,
+        580
+      ]
+    }
+  ],
+  "vlm_candidate_crops": [
+    {
+      "frame": 318,
+      "time_sec": 5.3,
+      "label": "drone",
+      "track_id": 2,
+      "yolo_confidence": 0.8945,
+      "bbox_xyxy": [
+        351,
+        510,
+        699,
+        637
+      ],
+      "crop_path": "F:\\PFE\\frt\\frd8\\flask-app\\outputs\\crops\\crop_001_drone_t2_f318_c0p8945.jpg"
+    }
+  ],
+  "tracking": {
+    "enabled": true,
+    "tracker": "bytetrack.yaml",
+    "tracked_detections": 415,
+    "unique_tracks": 1,
+    "avg_track_duration_frames": 491.0,
+    "avg_track_duration_sec": 8.18,
+    "longest_track_duration_frames": 491,
+    "longest_track_duration_sec": 8.18,
+    "top_tracks": [
+      {
+        "track_id": 2,
+        "label": "drone",
+        "first_frame": 37,
+        "last_frame": 527,
+        "duration_frames": 491,
+        "duration_sec": 8.18,
+        "detection_count": 415,
+        "max_confidence": 0.8945
+      }
+    ]
+  },
+  "vlm_analysis": {
+    "status": "error",
+    "provider": "cosmos",
+    "model": "nvidia/Cosmos-Reason2-2B",
+    "reason": "Failed to load Cosmos model: name '_COSMOS_MODEL' is not defined",
+    "results": []
+  }
+}
